@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>I am 2nd Bible</title>
+    <meta name="theme-color" content="#09090b" id="theme-meta" />
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">    <link rel="manifest" href="/manifest.json" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+      body { font-family: 'Inter', sans-serif; -webkit-tap-highlight-color: transparent; }
+      .bible-text { font-family: 'Crimson Pro', serif; }
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      .safe-top { padding-top: env(safe-area-inset-top, 0px); }
+      .safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0px); }
+
+      /* Animations retained for your UI */
+      @keyframes toastIn { from { opacity: 0; transform: translate(-50%, -20px); } to { opacity: 1; transform: translate(-50%, 0); } }
+      .animate-toast-in { animation: toastIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+      /* ... rest of your existing animations ... */
+    </style>
+    <script type="module" crossorigin src="/assets/index-W6I772Tm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CYbJCi5e.css">
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      // The slash / is critical to ensure it covers the whole site scope
+      navigator.serviceWorker.register('/sw.js')
+        .then(reg => console.log('Sanctuary Synchronized'))
+        .catch(err => console.log('Sync Failed:', err));
+    });
+  }
+</script>
+  </body>
+</html>

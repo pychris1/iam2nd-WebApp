@@ -1,0 +1,16 @@
+{
+  "name": "I am 2nd Bible",
+  "short_name": "I am 2nd",
+  "description": "A minimalist and modern Bible study app with personal reflections and AI insights.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+"icons": [
+  {
+    "src": "/app-icon.png",
+    "sizes": "512x512",
+    "type": "image/png"
+  }
+]
+}
